@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="OrderedChoiceListControl_DisplayName" xml:space="preserve">
+    <value>Ordered Choice List</value>
+  </data>
+  <data name="OrderedChoiceListControl_Description" xml:space="preserve">
+    <value>Select and order Choice options. Saves the values as a comma-separated list.</value>
+  </data>
+  <data name="OrderedValue_DisplayName" xml:space="preserve">
+    <value>Ordered Value</value>
+  </data>
+  <data name="OrderedValue_Description" xml:space="preserve">
+    <value>Text column where the ordered values are saved, e.g. 857620002,857620001.</value>
+  </data>
+  <data name="ChoiceSource_DisplayName" xml:space="preserve">
+    <value>Choice Source</value>
+  </data>
+  <data name="ChoiceSource_Description" xml:space="preserve">
+    <value>Choice column used to get the available options. Its value is not changed.</value>
+  </data>
+  <data name="SelectionMode_DisplayName" xml:space="preserve">
+    <value>Selection Mode</value>
+  </data>
+  <data name="SelectionMode_Description" xml:space="preserve">
+    <value>Pick and order some options, or order all of them.</value>
+  </data>
+  <data name="SelectionMode_SelectAndOrder_DisplayName" xml:space="preserve">
+    <value>Select and Order</value>
+  </data>
+  <data name="SelectionMode_SelectAndOrder_Description" xml:space="preserve">
+    <value>Users choose the options and then order them.</value>
+  </data>
+  <data name="SelectionMode_OrderAll_DisplayName" xml:space="preserve">
+    <value>Order All Options</value>
+  </data>
+  <data name="SelectionMode_OrderAll_Description" xml:space="preserve">
+    <value>All options are included. Users can only change the order.</value>
+  </data>
+  <data name="MaxSelectedOptions_DisplayName" xml:space="preserve">
+    <value>Maximum Selected Options</value>
+  </data>
+  <data name="MaxSelectedOptions_Description" xml:space="preserve">
+    <value>Maximum number of selected options. 0 means no limit.</value>
+  </data>
+  <data name="MinSelectedOptions_DisplayName" xml:space="preserve">
+    <value>Minimum Selected Options</value>
+  </data>
+  <data name="MinSelectedOptions_Description" xml:space="preserve">
+    <value>Minimum number of selected options. 0 means no minimum.</value>
+  </data>
+  <data name="DefaultOrder_DisplayName" xml:space="preserve">
+    <value>Default Order</value>
+  </data>
+  <data name="DefaultOrder_Description" xml:space="preserve">
+    <value>Order used by 'Reset order' and, in 'Order All Options' mode, as the initial order. E.g. 857620002,857620001. If empty, the Choice order is used.</value>
+  </data>
+  <data name="ShowResetButton_DisplayName" xml:space="preserve">
+    <value>Show Reset Button</value>
+  </data>
+  <data name="ShowResetButton_Description" xml:space="preserve">
+    <value>Show the 'Reset order' button.</value>
+  </data>
+  <data name="ShowMoveButtons_DisplayName" xml:space="preserve">
+    <value>Show Move Buttons</value>
+  </data>
+  <data name="ShowMoveButtons_Description" xml:space="preserve">
+    <value>Show the move up and move down buttons.</value>
+  </data>
+  <data name="FullWidth_DisplayName" xml:space="preserve">
+    <value>Full Width</value>
+  </data>
+  <data name="FullWidth_Description" xml:space="preserve">
+    <value>Use the full width of the form column. If No, the control is at most 720px wide.</value>
+  </data>
+  <data name="add-option-placeholder" xml:space="preserve">
+    <value>Choose options</value>
+  </data>
+  <data name="options-loading-label" xml:space="preserve">
+    <value>Loading options...</value>
+  </data>
+  <data name="reset-order-label" xml:space="preserve">
+    <value>Reset order</value>
+  </data>
+  <data name="reset-order-tooltip" xml:space="preserve">
+    <value>Reset to the default order</value>
+  </data>
+  <data name="empty-state-label" xml:space="preserve">
+    <value>No options selected</value>
+  </data>
+  <data name="empty-state-hint" xml:space="preserve">
+    <value>Choose options above to build the priority order.</value>
+  </data>
+  <data name="no-options-available-label" xml:space="preserve">
+    <value>No options available</value>
+  </data>
+  <data name="limit-reached-label" xml:space="preserve">
+    <value>Maximum reached. Deselect an option to choose another.</value>
+  </data>
+  <data name="below-minimum-label" xml:space="preserve">
+    <value>Select at least {min} options ({count} selected).</value>
+  </data>
+  <data name="config-error-min-greater-than-max" xml:space="preserve">
+    <value>Minimum selected options cannot be greater than the maximum.</value>
+  </data>
+  <data name="config-error-min-greater-than-available" xml:space="preserve">
+    <value>Minimum selected options cannot be greater than the number of available options.</value>
+  </data>
+  <data name="config-error-invalid-default-order" xml:space="preserve">
+    <value>Default order contains values that don't exist in the Choice.</value>
+  </data>
+  <data name="selected-count-label" xml:space="preserve">
+    <value>{count} of {max} selected</value>
+  </data>
+  <data name="selected-count-label-unbounded" xml:space="preserve">
+    <value>{count} selected</value>
+  </data>
+  <data name="drag-hint-label" xml:space="preserve">
+    <value>Drag items to reorder</value>
+  </data>
+  <data name="unavailable-options-notice" xml:space="preserve">
+    <value>Some previously selected options are no longer available and were removed.</value>
+  </data>
+  <data name="move-up-label" xml:space="preserve">
+    <value>Move {label} up</value>
+  </data>
+  <data name="move-down-label" xml:space="preserve">
+    <value>Move {label} down</value>
+  </data>
+  <data name="remove-label" xml:space="preserve">
+    <value>Remove {label}</value>
+  </data>
+  <data name="row-position-label" xml:space="preserve">
+    <value>Position {position}: {label}</value>
+  </data>
+  <data name="keyboard-reorder-hint" xml:space="preserve">
+    <value>Press Alt+ArrowUp or Alt+ArrowDown to reorder.</value>
+  </data>
+</root>

@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<manifest>
+  <control
+    namespace="novalogica"
+    constructor="OrderedChoiceListControl"
+    version="0.0.3"
+    display-name-key="OrderedChoiceListControl_DisplayName"
+    description-key="OrderedChoiceListControl_Description"
+    control-type="virtual"
+  >
+    <type-group name="ChoiceSourceTypes">
+      <type>MultiSelectOptionSet</type>
+      <type>OptionSet</type>
+    </type-group>
+
+    <property
+      name="orderedValue"
+      display-name-key="OrderedValue_DisplayName"
+      description-key="OrderedValue_Description"
+      of-type="SingleLine.Text"
+      usage="bound"
+      required="true"
+    />
+
+    <property
+      name="choiceSource"
+      display-name-key="ChoiceSource_DisplayName"
+      description-key="ChoiceSource_Description"
+      of-type-group="ChoiceSourceTypes"
+      usage="bound"
+      required="true"
+    />
+
+    <property
+      name="selectionMode"
+      display-name-key="SelectionMode_DisplayName"
+      description-key="SelectionMode_Description"
+      of-type="Enum"
+      usage="input"
+      required="false"
+      default-value="0"
+    >
+      <value
+        name="SelectAndOrder"
+        display-name-key="SelectionMode_SelectAndOrder_DisplayName"
+        description-key="SelectionMode_SelectAndOrder_Description"
+        default="true"
+      >0</value>
+      <value
+        name="OrderAll"
+        display-name-key="SelectionMode_OrderAll_DisplayName"
+        description-key="SelectionMode_OrderAll_Description"
+      >1</value>
+    </property>
+
+    <property
+      name="maxSelectedOptions"
+      display-name-key="MaxSelectedOptions_DisplayName"
+      description-key="MaxSelectedOptions_Description"
+      of-type="Whole.None"
+      usage="input"
+      required="false"
+      default-value="0"
+    />
+
+    <property
+      name="minSelectedOptions"
+      display-name-key="MinSelectedOptions_DisplayName"
+      description-key="MinSelectedOptions_Description"
+      of-type="Whole.None"
+      usage="input"
+      required="false"
+      default-value="0"
+    />
+
+    <property
+      name="defaultOrder"
+      display-name-key="DefaultOrder_DisplayName"
+      description-key="DefaultOrder_Description"
+      of-type="SingleLine.Text"
+      usage="input"
+      required="false"
+    />
+
+    <property
+      name="showResetButton"
+      display-name-key="ShowResetButton_DisplayName"
+      description-key="ShowResetButton_Description"
+      of-type="TwoOptions"
+      usage="input"
+      required="false"
+      default-value="true"
+    />
+
+    <property
+      name="showMoveButtons"
+      display-name-key="ShowMoveButtons_DisplayName"
+      description-key="ShowMoveButtons_Description"
+      of-type="TwoOptions"
+      usage="input"
+      required="false"
+      default-value="true"
+    />
+
+    <property
+      name="fullWidth"
+      display-name-key="FullWidth_DisplayName"
+      description-key="FullWidth_Description"
+      of-type="TwoOptions"
+      usage="input"
+      required="false"
+      default-value="false"
+    />
+
+    <resources>
+      <code path="index.ts" order="1"/>
+      <css path="styles.css" order="1" />
+      <platform-library name="React" version="16.14.0" />
+      <platform-library name="Fluent" version="9.46.2" />
+      <resx path="strings/OrderedChoiceListControl.1033.resx" version="1.0.0" />
+    </resources>
+  </control>
+</manifest>

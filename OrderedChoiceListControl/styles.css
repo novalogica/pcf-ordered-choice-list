@@ -1,0 +1,241 @@
+/* Colors and spacing come from the Fluent theme variables set by FluentProvider.
+   Rules are scoped under .ocl-root so they win over the Fluent component styles. */
+
+.ocl-root {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 720px;
+    box-sizing: border-box;
+    row-gap: var(--spacingVerticalS);
+    font-family: var(--fontFamilyBase);
+}
+
+.ocl-root.ocl-root--full-width {
+    max-width: none;
+}
+
+/* Header */
+
+.ocl-root .ocl-header {
+    display: flex;
+    align-items: center;
+    column-gap: var(--spacingHorizontalS);
+}
+
+.ocl-root .ocl-dropdown {
+    min-width: 0;
+    width: 100%;
+}
+
+/* Notices */
+
+.ocl-root .ocl-config-notices {
+    display: flex;
+    flex-direction: column;
+    row-gap: var(--spacingVerticalS);
+    margin-bottom: var(--spacingVerticalS);
+}
+
+.ocl-root .ocl-notice {
+    display: flex;
+    align-items: flex-start;
+    column-gap: var(--spacingHorizontalXS);
+    color: var(--colorNeutralForeground3);
+}
+
+.ocl-root .ocl-notice--error {
+    color: var(--colorPaletteRedForeground1);
+}
+
+.ocl-root .ocl-notice--warning {
+    color: var(--colorPaletteDarkOrangeForeground1);
+}
+
+.ocl-root .ocl-notice-icon {
+    flex-shrink: 0;
+    margin-top: 1px;
+}
+
+/* Panel */
+
+.ocl-root .ocl-panel {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--colorNeutralStroke2);
+    border-radius: var(--borderRadiusMedium);
+    background-color: var(--colorNeutralBackground1);
+    overflow: hidden;
+}
+
+.ocl-root .ocl-meta-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    column-gap: var(--spacingHorizontalM);
+    row-gap: var(--spacingVerticalXXS);
+    padding: var(--spacingVerticalS) var(--spacingHorizontalM);
+    border-bottom: 1px solid var(--colorNeutralStroke2);
+}
+
+.ocl-root .ocl-count-label {
+    color: var(--colorNeutralForeground2);
+    font-weight: var(--fontWeightMedium);
+}
+
+.ocl-root .ocl-drag-hint {
+    color: var(--colorNeutralForeground3);
+}
+
+@media (max-width: 420px) {
+    .ocl-root .ocl-drag-hint {
+        display: none;
+    }
+}
+
+.ocl-root .ocl-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.ocl-root .ocl-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    row-gap: var(--spacingVerticalXS);
+    padding: var(--spacingVerticalM) var(--spacingHorizontalM);
+    text-align: center;
+    background-color: var(--colorNeutralBackground2);
+}
+
+.ocl-root .ocl-empty-icon,
+.ocl-root .ocl-empty-hint {
+    color: var(--colorNeutralForeground3);
+}
+
+.ocl-root .ocl-empty-title {
+    color: var(--colorNeutralForeground1);
+    font-weight: var(--fontWeightMedium);
+}
+
+.ocl-root .ocl-footer {
+    display: flex;
+    justify-content: flex-end;
+    padding: var(--spacingVerticalXS) var(--spacingHorizontalS);
+    border-top: 1px solid var(--colorNeutralStroke2);
+}
+
+/* List item */
+
+.ocl-root .ocl-item {
+    position: relative;
+}
+
+.ocl-root .ocl-drop-indicator {
+    position: absolute;
+    left: var(--spacingHorizontalM);
+    right: var(--spacingHorizontalM);
+    height: 2px;
+    background-color: var(--colorCompoundBrandStroke);
+    border-radius: var(--borderRadiusSmall);
+    pointer-events: none;
+}
+
+.ocl-root .ocl-drop-indicator--before {
+    top: -1px;
+}
+
+.ocl-root .ocl-drop-indicator--after {
+    bottom: -1px;
+}
+
+.ocl-root .ocl-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    min-height: 44px;
+    gap: var(--spacingHorizontalS);
+    padding: 0 var(--spacingHorizontalXS);
+    border-bottom: 1px solid var(--colorNeutralStroke2);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .ocl-root .ocl-row {
+        transition-property: background-color, box-shadow, transform;
+        transition-duration: var(--durationFast);
+        transition-timing-function: var(--curveEasyEase);
+    }
+}
+
+.ocl-root .ocl-row--last {
+    border-bottom: 0;
+}
+
+.ocl-root .ocl-row--interactive {
+    cursor: grab;
+    user-select: none;
+}
+
+.ocl-root .ocl-row--interactive:hover {
+    background-color: var(--colorNeutralBackground1Hover);
+}
+
+.ocl-root .ocl-row--interactive:focus-within {
+    outline: 2px solid var(--colorStrokeFocus2);
+    outline-offset: -2px;
+    z-index: 1;
+    position: relative;
+}
+
+.ocl-root .ocl-row--dragging {
+    cursor: grabbing;
+    background-color: var(--colorNeutralBackground1);
+    box-shadow: var(--shadow4);
+    transform: translateY(-1px);
+}
+
+.ocl-root .ocl-drag-handle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 20px;
+    height: 20px;
+    color: var(--colorNeutralForeground3);
+}
+
+.ocl-root .ocl-drag-handle--hidden {
+    visibility: hidden;
+}
+
+.ocl-root .ocl-position {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 22px;
+    height: 22px;
+    border-radius: var(--borderRadiusCircular);
+    background-color: var(--colorBrandBackground2);
+    color: var(--colorBrandForeground2);
+    font-size: var(--fontSizeBase200);
+    font-weight: var(--fontWeightSemibold);
+    font-variant-numeric: tabular-nums;
+}
+
+/* On narrow widths the actions wrap below the label instead of squeezing it. */
+.ocl-root .ocl-label {
+    flex: 1 1 6em;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.ocl-root .ocl-actions {
+    display: flex;
+    flex-shrink: 0;
+    margin-left: auto;
+    gap: var(--spacingHorizontalXXS);
+    cursor: default;
+}
